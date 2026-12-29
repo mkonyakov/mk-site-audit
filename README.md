@@ -10,7 +10,7 @@
 - **SSL и HTTPS:** валидность сертификата и количество дней до истечения.
 - **SEO и мессенджеры:** `<title>`, `<meta name="description">`, `viewport`, `canonical`, `og:image` (превью ссылок в Telegram), количество `<h1>`, наличие `alt` у изображений, доступность `robots.txt` и `sitemap.xml`.
 - **Контакты:** валидация ссылок `tel:` и `mailto:`.
-- **Заголовки безопасности (AppSec):** `Strict-Transport-Security`, `Content-Security-Policy`, `X-Content-Type-Options`, `X-Frame-Options` / `frame-ancestors`, `Referrer-Policy`.
+- **Заголовки безопасности (InfoSec):** `Strict-Transport-Security`, `Content-Security-Policy`, `X-Content-Type-Options`, `X-Frame-Options` / `frame-ancestors`, `Referrer-Policy`.
 
 ## Использование
 
